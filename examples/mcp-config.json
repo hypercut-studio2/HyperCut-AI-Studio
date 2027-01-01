@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "hypercut": {
+      "command": "C:/path/to/HyperCut-AI-Studio/.venv/Scripts/python.exe",
+      "args": [
+        "C:/path/to/HyperCut-AI-Studio/launcher.py",
+        "mcp"
+      ],
+      "env": {
+        "HC_HOME": "C:/path/to/workspace"
+      }
+    }
+  }
+}

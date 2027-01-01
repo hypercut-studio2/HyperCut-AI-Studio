@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HyperCut mini</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="mini.css">
+</head>
+<body>
+<header>
+  <span id="dot" class="dot" title="Preview state"></span>
+  <span id="state">Starting</span>
+  <span class="grow"></span>
+  <select id="height" title="Preview height"><option>140</option><option selected>240</option><option>320</option><option>360</option></select>
+  <select id="every" title="How often a new preview is drawn"><option value="step">every step</option><option value="120">2 min</option><option value="240" selected>4 min</option><option value="480">8 min</option></select>
+  <button id="power" title="Turn the mini preview on or off">On</button>
+  <button id="now" title="Draw a preview now">↻</button>
+</header>
+<main>
+  <div id="screen">
+    <video id="va" muted loop playsinline></video>
+    <video id="vb" muted loop playsinline></video>
+    <div id="empty">No preview yet. It appears after the AI's next step.</div>
+    <button id="sound" title="Sound on or off">🔇</button>
+  </div>
+  <div id="strip" title="Shots. Click to jump. Drag a cut to suggest a new place for it"><div id="head"></div></div>
+  <div id="doing"><b>AI now:</b> <span id="step">waiting</span></div>
+  <details id="stepsbox"><summary>Last steps</summary><ol id="steps"></ol></details>
+  <ul id="advice"></ul>
+  <form id="noteform">
+    <input id="note" maxlength="300" placeholder="Note for the AI (it reads it at its next step)" autocomplete="off">
+    <label title="Attach the time shown in the preview"><input type="checkbox" id="attime" checked>at time</label>
+    <button>Send</button>
+  </form>
+  <div id="toast"></div>
+</main>
+<script src="mini.js"></script>
+</body>
+</html>

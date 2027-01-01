@@ -1,0 +1,7 @@
+PROJECT new "Opening titles" 640x360 24fps
+PROJECT background #0b101b
+SHAPE add circle AS orb COLOR #126657 DUR 2s RADIUS 29%
+TEXT add "HyperCut" SIZE 70 COLOR #aaffdd DUR 2s AS title ANIM_IN pop
+KEYFRAME set title.scale AT 0 VALUE 1 -> AT 2 VALUE 1.28 EASE ease-in-out
+TRANSITION title out fade 250ms
+EXPORT opening.mp4

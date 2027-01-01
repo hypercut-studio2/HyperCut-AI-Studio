@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HyperCut AI Studio</title><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="icon.svg">
+<meta name="theme-color" content="#0b0e11"><meta name="color-scheme" content="dark"><link rel="stylesheet" href="studio.css"></head>
+<body>
+<svg class="symbols" aria-hidden="true">
+<symbol id="i-undo" viewBox="0 0 16 16"><path d="M6 3 3 6l3 3M3 6h6.5a3.5 3.5 0 0 1 0 7H7"/></symbol>
+<symbol id="i-redo" viewBox="0 0 16 16"><path d="m10 3 3 3-3 3m3-3H6.5a3.5 3.5 0 0 0 0 7H9"/></symbol>
+<symbol id="i-play" viewBox="0 0 16 16"><path class="solid" d="M5 3.2v9.6L13 8z"/></symbol>
+<symbol id="i-pause" viewBox="0 0 16 16"><path class="solid" d="M4.2 3.5h2.4v9H4.2zm5.2 0h2.4v9H9.4z"/></symbol>
+<symbol id="i-back" viewBox="0 0 16 16"><path d="M4 3.5v9"/><path class="solid" d="M12 3.5v9L6 8z"/></symbol>
+<symbol id="i-next" viewBox="0 0 16 16"><path d="M12 3.5v9"/><path class="solid" d="M4 3.5v9L10 8z"/></symbol>
+<symbol id="i-split" viewBox="0 0 16 16"><path d="M8 1.5v13M5.5 5 2.5 8l3 3M10.5 5l3 3-3 3"/></symbol>
+<symbol id="i-trash" viewBox="0 0 16 16"><path d="M3 4.5h10M6.5 4.5V3h3v1.5M4.6 4.5l.6 8.5h5.6l.6-8.5"/></symbol>
+<symbol id="i-magnet" viewBox="0 0 16 16"><path d="M3.5 2.5v5.2a4.5 4.5 0 0 0 9 0V2.5H9.7v5a1.7 1.7 0 0 1-3.4 0v-5zM3.5 5.2h2.8M9.7 5.2h2.8"/></symbol>
+<symbol id="i-close" viewBox="0 0 16 16"><path d="M8 2v12M1.5 8h4M3.6 5.8 5.8 8l-2.2 2.2M14.5 8h-4M12.4 5.8 10.2 8l2.2 2.2"/></symbol>
+<symbol id="i-flag" viewBox="0 0 16 16"><path d="M4 14V2.5h7.5L9.6 5.2 11.5 8H4"/></symbol>
+<symbol id="i-curve" viewBox="0 0 16 16"><path d="M2 13C8 13 7 3 14 3"/></symbol>
+<symbol id="i-fine" viewBox="0 0 16 16"><path d="M2 12.5h12M3 12.5V9M5.5 12.5v-2M8 12.5V9M10.5 12.5v-2M13 12.5V9M8 2v4M6 4l2 2 2-2"/></symbol>
+<symbol id="i-plus" viewBox="0 0 16 16"><path d="M8 3v10M3 8h10"/></symbol>
+<symbol id="i-minus" viewBox="0 0 16 16"><path d="M3 8h10"/></symbol>
+<symbol id="i-fit" viewBox="0 0 16 16"><path d="M2 4v8M14 4v8M4.5 8h7M6.5 6l-2 2 2 2M9.5 6l2 2-2 2"/></symbol>
+<symbol id="i-eye" viewBox="0 0 16 16"><path d="M1.5 8S4 3.8 8 3.8 14.5 8 14.5 8 12 12.2 8 12.2 1.5 8 1.5 8z"/><circle cx="8" cy="8" r="1.8"/></symbol>
+<symbol id="i-eye-off" viewBox="0 0 16 16"><path d="M1.5 8S4 3.8 8 3.8 14.5 8 14.5 8 12 12.2 8 12.2 1.5 8 1.5 8zM3 13.5 13 2.5"/></symbol>
+<symbol id="i-sound" viewBox="0 0 16 16"><path d="M2.5 6v4h2.3L8 12.8V3.2L4.8 6zM10.6 5.6a3.4 3.4 0 0 1 0 4.8M12.5 3.8a6 6 0 0 1 0 8.4"/></symbol>
+<symbol id="i-sound-off" viewBox="0 0 16 16"><path d="M2.5 6v4h2.3L8 12.8V3.2L4.8 6zM10.6 6.2l3.6 3.6M14.2 6.2l-3.6 3.6"/></symbol>
+<symbol id="i-lock" viewBox="0 0 16 16"><path d="M4 7.5h8v6H4zM5.5 7.5V5.2a2.5 2.5 0 0 1 5 0v2.3"/></symbol>
+<symbol id="i-unlock" viewBox="0 0 16 16"><path d="M4 7.5h8v6H4zM5.5 7.5V4.8a2.5 2.5 0 0 1 4.8-1"/></symbol>
+<symbol id="i-text" viewBox="0 0 16 16"><path d="M3 4.5V3h10v1.5M8 3v10M6 13h4"/></symbol>
+<symbol id="i-card" viewBox="0 0 16 16"><path d="M2 3.5h12v9H2zM4.5 9.8h4.5M4.5 7h7"/></symbol>
+<symbol id="i-captions" viewBox="0 0 16 16"><path d="M2 3.5h12v9H2zM4.5 10h3M9.3 10h2.2"/></symbol>
+<symbol id="i-star" viewBox="0 0 16 16"><path d="m8 2 1.6 4.4L14 8 9.6 9.6 8 14 6.4 9.6 2 8l4.4-1.6z"/></symbol>
+<symbol id="i-swap" viewBox="0 0 16 16"><path d="M2 3.5h7v9H2zM6 6.5v3l3-1.5zM9 3.5h5v9H9"/></symbol>
+<symbol id="i-x" viewBox="0 0 16 16"><path d="m4 4 8 8m0-8-8 8"/></symbol>
+<symbol id="i-check" viewBox="0 0 16 16"><path d="M3 8.5 6.5 12 13 4.5"/></symbol>
+<symbol id="i-full" viewBox="0 0 16 16"><path d="M2.5 6V2.5H6M10 2.5h3.5V6M13.5 10v3.5H10M6 13.5H2.5V10"/></symbol>
+<symbol id="i-safe" viewBox="0 0 16 16"><path d="M1.5 3h13v10h-13z"/><path stroke-dasharray="1.6 1.4" d="M4 5.3h8v5.4H4z"/></symbol>
+<symbol id="i-key" viewBox="0 0 16 16"><path d="M8 3.5 12.5 8 8 12.5 3.5 8z"/></symbol>
+<symbol id="i-import" viewBox="0 0 16 16"><path d="M8 10.5V3M4.8 6.2 8 3l3.2 3.2M3 13.5h10"/></symbol>
+<symbol id="i-stop" viewBox="0 0 16 16"><path class="solid" d="M4 4h8v8H4z"/></symbol>
+<symbol id="i-save" viewBox="0 0 16 16"><path d="M8 2.5v7.7M4.8 7 8 10.2 11.2 7M3 13.5h10"/></symbol>
+</svg>
+<header><img src="icon.svg" width="26" height="26" alt=""><strong>HyperCut</strong><button id="project" class="quiet" title="Name, versions and history"></button><span id="spec"></span><span class="space"></span>
+<button id="undo" class="icon" aria-label="Undo"><svg class="i"><use href="#i-undo"/></svg></button><button id="redo" class="icon" aria-label="Redo"><svg class="i"><use href="#i-redo"/></svg></button>
+<button id="team" title="Seven helpers edit at the same time, and you watch"><span class="pips"><i data-seat="shots"></i><i data-seat="titles"></i><i data-seat="sound"></i><i data-seat="effects"></i><i data-seat="cutout"></i><i data-seat="precision"></i><i data-seat="check"></i></span>Team</button><button id="goals" title="Say what the film must fulfil">Goals</button><button id="check" title="Measure the film against its goals and for technical problems">Check</button><button class="primary" id="export">Export</button></header>
+<div id="bar" aria-hidden="true"></div>
+<div id="jobs" aria-live="polite"></div>
+<div id="parts" hidden></div>
+<main id="main">
+<section class="bin" id="bin" aria-label="Media">
+<div class="adders" role="group" aria-label="Add to the film"><button id="import"><svg class="i"><use href="#i-import"/></svg>Import</button><button id="addText"><svg class="i"><use href="#i-text"/></svg>Text</button><button id="designs" title="Ready-made titles, name bars, moving graphs and formulas"><svg class="i"><use href="#i-card"/></svg>Templates</button><button id="effects" title="Rain, glitch, film looks and more"><svg class="i"><use href="#i-star"/></svg>Effects</button><button id="transitions" title="How one shot changes into the next"><svg class="i"><use href="#i-swap"/></svg>Transitions</button><button id="captions" title="Write down what is said, at the right time"><svg class="i"><use href="#i-captions"/></svg>Captions</button></div>
+<input id="file" type="file" multiple hidden>
+<form id="seek4"><input id="wanted" type="search" placeholder="Describe a shot, e.g. a red car" aria-label="Find a shot by describing it"><button>Find</button></form>
+<div id="found" aria-live="polite"></div><div id="library"></div>
+</section>
+<section class="viewer" aria-label="Picture">
+<div class="stage" id="stage"><video playsinline id="player"></video><img id="still" alt="The film at the playhead" hidden><div id="overlay" hidden><div id="margins" hidden></div><svg id="outline" aria-hidden="true"></svg></div>
+<div id="empty"><h2 id="emptyTitle">Start your film</h2><p id="emptyText">Drop videos, pictures or music here.</p><div class="line"><button class="primary" id="askTeam" hidden>Let the team begin</button><button class="primary" id="firstImport">Import files</button><button id="demo">Try a moving title</button></div></div></div>
+<div class="transport"><output id="clock">00:00:00:00</output><span id="length"></span><span class="space"></span>
+<button id="back" class="icon" aria-label="One frame back"><svg class="i"><use href="#i-back"/></svg></button><button id="render" class="playing"><svg class="i"><use id="playIcon" href="#i-play"/></svg><span id="playText">Play</span></button><button id="next" class="icon" aria-label="One frame on"><svg class="i"><use href="#i-next"/></svg></button>
+<span class="space"></span><button id="safe" class="icon" aria-pressed="false" aria-label="Show the safe area for titles" title="Safe area for titles"><svg class="i"><use href="#i-safe"/></svg></button><button id="hush" class="icon" aria-pressed="false" aria-label="Silence playback" title="Silence playback"><svg class="i"><use id="hushIcon" href="#i-sound"/></svg></button><select id="canvas" aria-label="Picture format"><option value="">Format</option><option value="1920x1080">Landscape 16:9</option><option value="1080x1920">Portrait 9:16</option><option value="1080x1080">Square 1:1</option><option value="1080x1350">Portrait 4:5</option><option value="2520x1080">Wide 21:9</option></select><button id="full" class="icon" aria-label="Fill the screen" title="Fill the screen"><svg class="i"><use href="#i-full"/></svg></button></div>
+</section>
+<div class="tabs" id="tabs" role="tablist" aria-label="Panels"><button role="tab" id="tab-bin" aria-controls="bin">Media</button><button role="tab" id="tab-clip" aria-controls="panel-clip">Clip</button><button role="tab" id="tab-look" aria-controls="panel-look">Colour</button><button role="tab" id="tab-sound" aria-controls="panel-sound">Sound</button><button role="tab" id="tab-plan" aria-controls="panel-plan">Team</button><button role="tab" id="tab-film" aria-controls="panel-film">Project</button><button role="tab" id="tab-code" aria-controls="panel-code">Commands</button></div>
+<section class="side" id="side">
+<div role="tabpanel" id="panel-clip" aria-labelledby="tab-clip"></div>
+<div role="tabpanel" id="panel-look" aria-labelledby="tab-look" hidden></div>
+<div role="tabpanel" id="panel-sound" aria-labelledby="tab-sound" hidden></div>
+<div role="tabpanel" id="panel-plan" aria-labelledby="tab-plan" hidden></div>
+<div role="tabpanel" id="panel-film" aria-labelledby="tab-film" hidden></div>
+<div role="tabpanel" id="panel-code" aria-labelledby="tab-code" class="console" hidden><p>The same commands that an AI agent sends. Everything here can be undone.</p><textarea id="script" spellcheck="false" aria-label="Command script">INSPECT timeline --compact</textarea>
+<div class="line"><select id="examples" aria-label="Insert example"><option value="">Insert command</option><option>INSPECT timeline --compact</option><option>TEXT add "New title" ON T1 AT 0 DUR 3s SIZE 64</option><option>SHAPE add circle ON V1 AT 0 DUR 2s COLOR #61edbd</option><option>PREVIEW clip 0 1s</option><option>INSPECT events timeline</option><option>INSPECT safezones timeline 0 3s</option><option>VERIFY timeline</option><option>QUALITY</option><option>HELP</option></select><span class="space"></span><button id="test" title="Check the commands and list what they would change, without saving">Test</button><button class="primary" id="run" title="Ctrl and Enter">Run</button></div><pre id="result" tabindex="0" aria-label="Answer">Ready for commands</pre></div>
+</section>
+<div id="splitter" role="separator" aria-orientation="horizontal" aria-label="Height of the timeline" tabindex="0"></div>
+<section class="timeline" id="timeline" aria-label="Timeline">
+<div class="tools" role="toolbar" aria-label="Timeline tools"><button id="split" title="Cut the clip at the playhead (S)"><svg class="i"><use href="#i-split"/></svg>Split</button><button id="remove" title="Delete the clip (Delete)"><svg class="i"><use href="#i-trash"/></svg>Delete</button><button id="edit" title="Size, place, words and more (E)">Edit</button><span class="gap"></span>
+<button id="snap" aria-pressed="true" title="Edges pull towards cuts, markers and the playhead (N). Hold Alt to move freely"><svg class="i"><use href="#i-magnet"/></svg>Snap</button><button id="ripple" aria-pressed="false" title="On the main track, what follows closes up or makes room, and titles go along (R)"><svg class="i"><use href="#i-close"/></svg>Close gaps</button><span class="gap"></span>
+<button id="mark" title="Set a marker at the playhead (M)"><svg class="i"><use href="#i-flag"/></svg>Marker</button><button id="curve" title="Shape how a movement speeds up and slows down (C)"><svg class="i"><use href="#i-curve"/></svg>Curves</button><button id="fineOpen" aria-pressed="false" title="Every single picture, the exact beat and steps of 0.01 seconds (D)"><svg class="i"><use href="#i-fine"/></svg>0.01 s</button><select id="track" aria-label="Add a row"><option value="">Add row</option><option value="video">For pictures</option><option value="text">For words</option><option value="audio">For sound</option></select><span class="space"></span>
+<button id="zoomOut" class="icon" aria-label="Show more time"><svg class="i"><use href="#i-minus"/></svg></button><input id="zoom" type="range" min="0" max="100" step="1" value="0" aria-label="Zoom"><button id="zoomIn" class="icon" aria-label="Show more detail"><svg class="i"><use href="#i-plus"/></svg></button><button id="zoomFit" class="icon" aria-label="Show the whole film" title="Show the whole film (F)"><svg class="i"><use href="#i-fit"/></svg></button></div>
+<div class="scroller" id="scroller"><div class="lanes" id="lanes"><div class="rule-row"><div class="corner"></div><div class="ruler" id="ruler"><canvas id="ticks"></canvas><i id="flag"></i><input id="seek" type="range" min="0" max="1" value="0" aria-label="Playhead"></div></div><div id="tracks"></div><div id="field"><div id="marks"></div><i id="guide" hidden></i><div id="ghost" hidden></div><i id="needle"></i></div></div></div>
+</section>
+<section class="curves" id="curves" aria-label="Motion curves" hidden><nav><b>Curves</b><small id="curvename"></small><select id="prop" aria-label="What changes"></select><div class="space"></div><button id="addkey" class="primary" title="Add a key at the playhead">Add key</button><button id="dropkey">Delete key</button><button id="smooth" title="Remove sudden speed changes">Smooth</button><button id="clearkeys" title="Stop this movement">Clear</button><button id="curveclose" class="icon" aria-label="Close curves"><svg class="i"><use href="#i-x"/></svg></button></nav>
+<svg id="graph" tabindex="0" role="application" aria-label="Curve graph. Use the bracket keys to choose a key and the arrow keys to move it."></svg>
+<div class="tune"><label>Time<input type="number" id="keytime" step="0.01"></label><label>Value<input type="number" id="keyvalue" step="0.01"></label><label>Feel<select id="feel"></select></label><div class="lane-preview" title="Preview of the movement at real speed"><i id="ball" hidden></i></div></div><p id="curvehint"></p></section>
+<section class="fine" id="fine" aria-label="Very small timeline" hidden><nav><b>Very small timeline</b><small id="fineSpan"></small><div class="space"></div><select id="fineWide" aria-label="How much time is shown"><option value="0.5">Half a second</option><option value="1" selected>1 second</option><option value="2">2 seconds</option><option value="4">4 seconds</option></select><button id="fineBeat" title="Find the exact beat of the music">Find the beat</button><button id="fineAll" class="primary" title="Put every cut, title and effect of the film on the picture closest to the beat">Everything on the beat</button><button id="fineClose" class="icon" aria-label="Close the very small timeline"><svg class="i"><use href="#i-x"/></svg></button></nav>
+<div id="fineView"><canvas id="fineCanvas"></canvas><div id="fineEdges"></div></div>
+<div class="line" id="fineSteps" role="group" aria-label="Move the chosen edge"><button id="fineBack" title="One picture to the left (Left arrow)">− 1 picture</button><button id="fineLess" title="A hundredth of a second to the left (Shift and Left arrow)">− 0.01 s</button><button id="fineSnap" class="primary">On the beat</button><button id="fineMore" title="A hundredth of a second to the right (Shift and Right arrow)">+ 0.01 s</button><button id="fineOn1" title="One picture to the right (Right arrow)">+ 1 picture</button><small id="fineEdge" role="status"></small></div><div id="fineNote"></div></section>
+</main><footer><span id="status" role="status">Connecting…</span><span class="space"></span><button id="help" class="quiet">Shortcuts</button><a href="/docs" target="_blank" rel="noopener">API docs</a></footer>
+<div id="toast" role="alert" hidden></div>
+<dialog id="delivery" aria-labelledby="deliveryTitle"><form method="dialog"><nav><b id="deliveryTitle">Export the film</b><button class="icon" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></nav><div class="stack"><label>File name<input id="filename" value="final.mp4"></label><label>Size<select id="outSize"><option value="">As the project</option><option>720p</option><option>1080p</option><option>2K</option><option>4K</option></select></label><label>Quality<select id="crf"><option value="">Good</option><option value="16">Best, larger file</option><option value="28">Small file</option></select></label><label class="tick"><input type="checkbox" id="chip" checked> Use the video chip if there is one. Less work for the computer, but a larger file</label><label class="tick"><input type="checkbox" id="inParts"> In parts of 5 seconds, while I go on editing. For slow computers and long films</label><button type="button" class="small" id="outMore" aria-expanded="false">More</button><label class="tick" id="outBestRow" hidden><input type="checkbox" id="outBest"> Best quality: AI sharpening and smooth motion. Needs two free programs and takes much longer</label><small id="deliveryNote"></small><button class="primary" id="save">Export</button></div></form></dialog>
+<dialog id="goalDialog" aria-label="Goals"><form id="goalForm">
+<nav><b>Goals of the film</b><button type="button" id="goalClose">Close</button></nav>
+<label>Length in seconds <input id="goalTime" type="number" min="0.001" step="any" placeholder="Any"></label>
+<label>Picture size <input id="goalSize" pattern="[1-9][0-9]*x[1-9][0-9]*" placeholder="1080x1920"></label>
+<label>Words to show, one phrase per line<textarea id="goalText" rows="3"></textarea></label>
+<small>Blank means no goal. Leave timed phrases or length ranges unchanged to keep their timing. Use Check after saving.</small>
+<button class="primary" id="goalSave">Save goals</button>
+<label>Or choose a format<select id="socialChoice"><option value="short">Short</option><option value="reel">Reel</option><option value="tiktok">TikTok</option><option value="square">Square</option><option value="landscape">Landscape</option></select></label>
+<small>Resizes the picture and sets length, volume, title margins and no empty bars. A shorter length or wider margin of your own stays. Save other changes first.</small>
+<button type="button" id="socialApply">Apply format and check</button><p role="alert" id="goalError"></p>
+</form></dialog>
+<dialog id="quality" aria-label="Check"><nav><b>Check</b><button id="qclose" class="icon" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></nav><p id="qsummary"></p><div id="issues"></div><nav><small>These are measurements. Look at the film as well.</small><button id="deep" title="Draws the film and checks titles, transitions, freezes, black frames and more">Check more closely</button><button id="fix" class="primary">Fix safe issues</button></nav></dialog>
+<dialog id="fxDialog" aria-label="Effects"><nav><b>Effects</b><small id="fxTarget"></small><div class="space"></div><button id="fxClose">Close</button></nav>
+<div class="fxbar"><label>Put on<select id="fxWhere"></select></label><label id="fxInside">Only<select id="fxInto"></select></label><label>Strength<input id="fxAmount" type="range" min="0.1" max="1" step="0.05" value="0.5"></label><label><span>Speed <output id="fxPace">1</output></span><input id="fxSpeed" type="range" min="-2" max="2" step="0.25" value="0"></label><input id="fxSearch" type="search" placeholder="Search, e.g. rain" aria-label="Search effects"></div>
+<div id="fxOn"></div><div id="fxGroups" role="group" aria-label="Kinds of effects"></div><div id="fxList"></div></dialog>
+<dialog id="swapDialog" aria-label="Transitions"><nav><b>Transitions</b><small id="swapNote" role="status"></small><div class="space"></div><button id="swapClose">Close</button></nav>
+<div class="fxbar"><label>Where<select id="swapWhere"></select></label><label>Seconds<input id="swapTime" type="number" min="0.1" max="5" step="0.1" value="0.5"></label><button id="swapOff">Take off</button></div><div id="swapList" class="cards"></div></dialog>
+<dialog id="sheetDialog" aria-labelledby="sheetTitle"><nav><b id="sheetTitle"></b><div class="space"></div><button id="sheetClose">Close</button></nav><img id="sheetPicture" alt=""><p id="sheetNote"></p></dialog>
+<dialog id="designDialog" aria-label="Templates"><form id="designForm"><nav><b>Templates</b><button type="button" id="designClose">Close</button></nav>
+<label>Design<select id="designName"></select></label><small id="designAbout"></small><div id="designFields"></div>
+<label>Length in seconds<input id="designTime" type="number" min="0.5" step="any"></label>
+<button class="primary" id="designSave">Add at the playhead</button><p role="alert" id="designError"></p></form></dialog>
+<dialog id="layerPanel" aria-label="Scene layers"><form method="dialog"><button>Close</button></form>
+<h3>Edit a scene layer</h3><p>Changes affect every use of this scene. Animated values stay read-only.</p>
+<label>Layer <select id="layerName"></select></label>
+<label>Left to right (pixels) <input id="layerX" type="number" step="any"></label>
+<label>Top to bottom (pixels) <input id="layerY" type="number" step="any"></label>
+<label>Show from (seconds) <input id="layerIn" type="number" min="0" step="any"></label>
+<label>Until (seconds) <input id="layerOut" type="number" min="0" step="any"></label>
+<p id="layerWarning"></p><button id="layerSave">Apply changes</button></dialog>
+<dialog id="speechPanel" aria-label="Transcript"><form method="dialog"><button>Close</button></form>
+<p>Tap words to mark them for removal. Filler suggestions are underlined. Unselected words stay.</p><p id="speechWords"></p>
+<label>Remove <select id="speechMode"><option value="select">Only selected words</option><option selected value="delete">Words by number</option><option value="sentence">Sentence by number</option><option value="fillers">Review filler words</option><option value="pauses">Pauses longer than (seconds)</option></select></label>
+<input id="speechRange" placeholder="First and last, e.g. 2 5" aria-label="Word numbers, sentence, or pause length">
+<button id="speechCheck">Check cuts</button><p id="speechReview"></p>
+<audio controls hidden id="hearCut"></audio><button id="speechApply" disabled>Cut from all tracks</button></dialog>
+<dialog id="cameraDialog" aria-label="Second camera"><form method="dialog"><nav><b>Switch to another camera</b><button class="icon" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></nav><div class="stack"><p>From the playhead on, the picture comes from the other recording. The sound stays. Both recordings are lined up by what they hear.</p><label>Camera<select id="cameraName"></select></label><button class="primary" id="cameraGo">Switch at the playhead</button></div></form></dialog>
+<dialog id="newDialog" aria-label="New project"><form id="newForm"><nav><b>New project</b><button type="button" id="newClose" class="icon" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></nav><div class="stack"><label>Name<input id="newName" value="My film" maxlength="80" required></label><label>Format<select id="newSize"><option value="1920x1080">Landscape 16:9</option><option value="1080x1920">Portrait 9:16</option><option value="1080x1080">Square 1:1</option><option value="1080x1350">Portrait 4:5</option></select></label><label>Pictures per second<select id="newRate"><option>24</option><option>25</option><option selected>30</option><option>50</option><option>60</option></select></label><small id="newNote"></small><button class="primary">Start</button></div></form></dialog>
+<dialog id="keys" aria-label="Shortcuts"><nav><b>Shortcuts</b><button id="keysClose" class="icon" aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></nav><dl id="keyList"></dl></dialog>
+<script src="app.js"></script><script src="timeline.js"></script><script src="panels.js"></script><script src="project.js"></script><script src="review.js"></script><script src="curves.js"></script><script src="fine.js"></script><script src="designs.js"></script><script src="effects.js"></script><script src="cutouts.js"></script><script src="team.js"></script><script src="start.js"></script></body></html>

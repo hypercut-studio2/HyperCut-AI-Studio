@@ -1,0 +1,220 @@
+{
+ "about": "A sentence someone said, with their name",
+ "duration": 5,
+ "fields": {
+  "words": {
+   "type": "text",
+   "default": "Write what was said here"
+  },
+  "author": {
+   "type": "text",
+   "default": "Who said it"
+  },
+  "accent": {
+   "type": "color",
+   "default": "#61edbd",
+   "brand": "accent"
+  },
+  "paper": {
+   "type": "color",
+   "default": "#12151c",
+   "brand": "paper"
+  },
+  "font": {
+   "type": "font",
+   "default": "",
+   "brand": "font"
+  }
+ },
+ "scene": {
+  "background": "{paper}",
+  "layers": [
+   {
+    "id": "all",
+    "type": "group",
+    "opacity": {
+     "keys": [
+      [
+       {
+        "=": "D-0.45"
+       },
+       1
+      ],
+      [
+       {
+        "=": "D-0.05"
+       },
+       0,
+       "ease-in"
+      ]
+     ]
+    },
+    "children": [
+     {
+      "id": "mark",
+      "type": "group",
+      "x": {
+       "=": "W/2"
+      },
+      "y": {
+       "=": "H/2-words_h/2-105"
+      },
+      "scale": {
+       "keys": [
+        [
+         0,
+         0.4
+        ],
+        [
+         0.6,
+         1,
+         "ease-out"
+        ]
+       ]
+      },
+      "opacity": {
+       "keys": [
+        [
+         0,
+         0
+        ],
+        [
+         0.4,
+         1,
+         "ease-out"
+        ]
+       ]
+      },
+      "children": [
+       {
+        "id": "m0",
+        "type": "path",
+        "x": -32,
+        "y": 0,
+        "d": "M 24 -34 C 0 -30 -22 -8 -22 16 C -22 32 -12 42 2 42 C 16 42 26 32 26 18 C 26 4 16 -4 4 -4 C 6 -14 14 -22 28 -26 Z",
+        "closed": true,
+        "fill": "{accent}"
+       },
+       {
+        "id": "m1",
+        "type": "path",
+        "x": 32,
+        "y": 0,
+        "d": "M 24 -34 C 0 -30 -22 -8 -22 16 C -22 32 -12 42 2 42 C 16 42 26 32 26 18 C 26 4 16 -4 4 -4 C 6 -14 14 -22 28 -26 Z",
+        "closed": true,
+        "fill": "{accent}"
+       }
+      ]
+     },
+     {
+      "id": "words",
+      "type": "text",
+      "text": "{words}",
+      "size": {
+       "=": "92+14*tall"
+      },
+      "fit": [
+       {
+        "=": "W-2.4*X"
+       },
+       {
+        "=": "H*.5"
+       }
+      ],
+      "lines": 6,
+      "x": {
+       "=": "W/2"
+      },
+      "y": {
+       "keys": [
+        [
+         0.25,
+         {
+          "=": "H/2+36"
+         }
+        ],
+        [
+         0.85,
+         {
+          "=": "H/2"
+         },
+         "ease-out"
+        ]
+       ]
+      },
+      "opacity": {
+       "keys": [
+        [
+         0.25,
+         0
+        ],
+        [
+         0.7,
+         1,
+         "ease-out"
+        ]
+       ]
+      },
+      "fill": "{on paper}",
+      "font": "{font}",
+      "origin": "center",
+      "align": "center",
+      "leading": 1.12
+     },
+     {
+      "id": "author",
+      "type": "text",
+      "text": "{author}",
+      "size": 42,
+      "fit": [
+       {
+        "=": "W-2*X"
+       },
+       70
+      ],
+      "lines": 1,
+      "x": {
+       "=": "W/2"
+      },
+      "y": {
+       "keys": [
+        [
+         0.8,
+         {
+          "=": "H/2+words_h/2+86+36"
+         }
+        ],
+        [
+         1.4,
+         {
+          "=": "H/2+words_h/2+86"
+         },
+         "ease-out"
+        ]
+       ]
+      },
+      "opacity": {
+       "keys": [
+        [
+         0.8,
+         0
+        ],
+        [
+         1.25,
+         1,
+         "ease-out"
+        ]
+       ]
+      },
+      "fill": "{accent over paper}",
+      "font": "{font}",
+      "origin": "center",
+      "align": "center",
+      "leading": 1.12,
+      "if": "author"
+     }
+    ]
+   }
+  ]
+ }
+}

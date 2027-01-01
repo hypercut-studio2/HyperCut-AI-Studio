@@ -1,0 +1,777 @@
+{
+ "python": "3.12",
+ "packages": [
+  {
+   "name": "altgraph",
+   "version": "0.17.5",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": false,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "annotated-doc",
+   "version": "0.0.7",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "annotated-types",
+   "version": "0.9.0",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "anyio",
+   "version": "4.16.0",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "attrs",
+   "version": "26.1.0",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "av",
+   "version": "19.1.0",
+   "licence": "BSD-3-Clause",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "AUTHORS.rst",
+    "LICENSE.txt"
+   ],
+   "note": "Its wheel bundles FFmpeg libraries under the LGPL and further codec licences."
+  },
+  {
+   "name": "brotli",
+   "version": "1.2.1",
+   "licence": "MIT",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "certifi",
+   "version": "2026.11.20",
+   "licence": "MPL-2.0",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "click",
+   "version": "8.5.1",
+   "licence": "BSD-3-Clause",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE.txt"
+   ]
+  },
+  {
+   "name": "colorama",
+   "version": "0.4.6",
+   "licence": "BSD",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE.txt"
+   ]
+  },
+  {
+   "name": "ctranslate2",
+   "version": "4.9.4",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": true,
+   "texts": []
+  },
+  {
+   "name": "fastapi",
+   "version": "0.168.4",
+   "licence": "MIT",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "faster-whisper",
+   "version": "1.2.1",
+   "licence": "MIT",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ],
+   "note": "The code is MIT. Whisper model weights have their own notice."
+  },
+  {
+   "name": "filelock",
+   "version": "4.7.0",
+   "licence": "MIT",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "flatbuffers",
+   "version": "26.12.11",
+   "licence": "Apache 2.0",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "fonttools",
+   "version": "4.69.1",
+   "licence": "MIT",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "LICENSE",
+    "LICENSE.external"
+   ]
+  },
+  {
+   "name": "freetype-py",
+   "version": "2.5.1",
+   "licence": "BSD-3-Clause",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "LICENSE.txt"
+   ]
+  },
+  {
+   "name": "fsspec",
+   "version": "2026.9.0",
+   "licence": "BSD-3-Clause",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "greenlet",
+   "version": "3.5.6",
+   "licence": "MIT AND PSF-2.0",
+   "direct": false,
+   "bundled": false,
+   "texts": [
+    "LICENSE",
+    "LICENSE.PSF"
+   ]
+  },
+  {
+   "name": "h11",
+   "version": "0.16.0",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE.txt"
+   ]
+  },
+  {
+   "name": "hf-xet",
+   "version": "1.8.2",
+   "licence": "Apache-2.0",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "httpcore",
+   "version": "1.0.9",
+   "licence": "BSD-3-Clause",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE.md"
+   ]
+  },
+  {
+   "name": "httpcore2",
+   "version": "2.18.2",
+   "licence": "BSD-3-Clause",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE.md"
+   ]
+  },
+  {
+   "name": "httpx",
+   "version": "0.29.0",
+   "licence": "BSD-3-Clause",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "LICENSE.md"
+   ]
+  },
+  {
+   "name": "httpx-sse",
+   "version": "0.4.3",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "httpx2",
+   "version": "2.18.2",
+   "licence": "BSD-3-Clause",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "LICENSE.md"
+   ]
+  },
+  {
+   "name": "huggingface_hub",
+   "version": "2.8.0",
+   "licence": "Apache-2.0",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "idna",
+   "version": "3.22",
+   "licence": "BSD-3-Clause",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE.md"
+   ]
+  },
+  {
+   "name": "imageio-ffmpeg",
+   "version": "0.8.2",
+   "licence": "BSD-2-Clause",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ],
+   "note": "Downloads or bundles an FFmpeg program. Builds with x264 or x265 are GPL."
+  },
+  {
+   "name": "iniconfig",
+   "version": "2.3.1",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": false,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "jsonschema",
+   "version": "4.26.0",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "COPYING"
+   ]
+  },
+  {
+   "name": "jsonschema-specifications",
+   "version": "2025.9.1",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "COPYING"
+   ]
+  },
+  {
+   "name": "mcp",
+   "version": "1.30.0",
+   "licence": "MIT",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "numpy",
+   "version": "2.5.5",
+   "licence": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "COPYING",
+    "LICENSE",
+    "LICENSE.md",
+    "LICENSE.txt"
+   ]
+  },
+  {
+   "name": "onnxruntime",
+   "version": "1.32.0",
+   "licence": "MIT",
+   "direct": true,
+   "bundled": true,
+   "texts": []
+  },
+  {
+   "name": "opencv-python-headless",
+   "version": "4.13.0.92",
+   "licence": "Apache-2.0",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "LICENSE-3RD-PARTY.txt",
+    "LICENSE.txt"
+   ],
+   "note": "Bundles FFmpeg libraries. See LICENSE-3RD-PARTY.txt in the package."
+  },
+  {
+   "name": "opentelemetry-api",
+   "version": "1.46.2",
+   "licence": "Apache-2.0",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "packaging",
+   "version": "26.4",
+   "licence": "Apache-2.0 OR BSD-2-Clause",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE",
+    "LICENSE.APACHE",
+    "LICENSE.BSD"
+   ]
+  },
+  {
+   "name": "pefile",
+   "version": "2024.8.26",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": false,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "pillow",
+   "version": "13.0.0",
+   "licence": "MIT-CMU",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "playwright",
+   "version": "1.66.1",
+   "licence": "Apache-2.0",
+   "direct": true,
+   "bundled": false,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "pluggy",
+   "version": "1.7.0",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": false,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "protobuf",
+   "version": "7.37.1",
+   "licence": "BSD-3-Clause",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "pydantic",
+   "version": "2.14.4",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "pydantic_core",
+   "version": "2.50.5",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "pydantic-settings",
+   "version": "2.16.4",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "Pygments",
+   "version": "2.21.1",
+   "licence": "BSD-2-Clause",
+   "direct": false,
+   "bundled": false,
+   "texts": [
+    "AUTHORS",
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "pyinstaller",
+   "version": "6.22.3",
+   "licence": "GPL-2.0-or-later with an exception for the programs it builds",
+   "direct": true,
+   "bundled": false,
+   "texts": [
+    "COPYING.txt"
+   ],
+   "note": "Build tool. Its exception allows any licence for the finished program."
+  },
+  {
+   "name": "pyinstaller-hooks-contrib",
+   "version": "2026.11",
+   "licence": "Apache Software",
+   "direct": false,
+   "bundled": false,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "PyJWT",
+   "version": "2.15.1",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "AUTHORS.rst",
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "pysubs2",
+   "version": "1.9.1",
+   "licence": "MIT",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "LICENSE.txt"
+   ]
+  },
+  {
+   "name": "pytest",
+   "version": "9.2.0",
+   "licence": "MIT",
+   "direct": true,
+   "bundled": false,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "python-bidi",
+   "version": "0.6.12",
+   "licence": "LGPL-3.0-or-later",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "AUTHORS.rst",
+    "COPYING",
+    "COPYING.LESSER",
+    "LICENSE-THIRD-PARTY.yml"
+   ],
+   "note": "Copyleft for changes to the library itself. Keep it replaceable."
+  },
+  {
+   "name": "python-dotenv",
+   "version": "1.2.4",
+   "licence": "BSD-3-Clause",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "python-multipart",
+   "version": "0.0.37",
+   "licence": "Apache-2.0",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "LICENSE.txt"
+   ]
+  },
+  {
+   "name": "pywin32",
+   "version": "312",
+   "licence": "PSF",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE",
+    "LICENSE.txt",
+    "License.txt",
+    "license.txt"
+   ]
+  },
+  {
+   "name": "pywin32-ctypes",
+   "version": "0.2.3",
+   "licence": "BSD-3-Clause",
+   "direct": false,
+   "bundled": false,
+   "texts": [
+    "LICENSE.txt"
+   ]
+  },
+  {
+   "name": "PyYAML",
+   "version": "6.0.5",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "referencing",
+   "version": "0.37.0",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "COPYING"
+   ]
+  },
+  {
+   "name": "rlottie-python",
+   "version": "1.3.8",
+   "licence": "LGPL-2.1",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ],
+   "note": "Copyleft for changes to the library itself. Keep it replaceable."
+  },
+  {
+   "name": "rpds-py",
+   "version": "2026.9.1",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "ruff",
+   "version": "0.17.8",
+   "licence": "MIT",
+   "direct": true,
+   "bundled": false,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "scipy",
+   "version": "1.18.1",
+   "licence": "BSD",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "LICENSE.txt"
+   ]
+  },
+  {
+   "name": "setuptools",
+   "version": "84.2.1",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": false,
+   "texts": [
+    "LICENSE",
+    "LICENSE.APACHE",
+    "LICENSE.BSD",
+    "LICENSE.txt"
+   ]
+  },
+  {
+   "name": "sse-starlette",
+   "version": "4.0.1",
+   "licence": "BSD-3-Clause",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "AUTHORS",
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "starlette",
+   "version": "1.11.2",
+   "licence": "BSD-3-Clause",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE.md"
+   ]
+  },
+  {
+   "name": "tokenizers",
+   "version": "0.23.3",
+   "licence": "Apache Software",
+   "direct": false,
+   "bundled": true,
+   "texts": []
+  },
+  {
+   "name": "tqdm",
+   "version": "4.70.2",
+   "licence": "MPL-2.0 AND MIT",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENCE"
+   ]
+  },
+  {
+   "name": "truststore",
+   "version": "0.10.5",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "typing_extensions",
+   "version": "4.16.0",
+   "licence": "PSF-2.0",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "typing-inspection",
+   "version": "0.4.5",
+   "licence": "MIT",
+   "direct": false,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "uharfbuzz",
+   "version": "0.57.0",
+   "licence": "Apache License 2.0",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "uvicorn",
+   "version": "0.58.0",
+   "licence": "BSD-3-Clause",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "LICENSE.md"
+   ]
+  },
+  {
+   "name": "websockets",
+   "version": "17.4",
+   "licence": "BSD-3-Clause",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "LICENSE"
+   ]
+  },
+  {
+   "name": "zopfli",
+   "version": "0.4.3",
+   "licence": "Apache-2.0",
+   "direct": true,
+   "bundled": true,
+   "texts": [
+    "COPYING"
+   ]
+  }
+ ]
+}

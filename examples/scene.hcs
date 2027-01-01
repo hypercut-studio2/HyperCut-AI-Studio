@@ -1,0 +1,7 @@
+# Copy examples/scene.json into the workspace assets folder first.
+PROJECT new "Scene example" 1280x720 60fps
+SCENE load scene.json AS impact
+SCENE add impact ON V1 AT 0 AS shot
+SCENE markers shot PREFIX hit
+QUALITY
+EXPORT scene.mp4

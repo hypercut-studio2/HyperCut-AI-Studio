@@ -1,0 +1,218 @@
+{
+ "about": "Name and role of a person at the bottom left",
+ "duration": 4,
+ "fields": {
+  "name": {
+   "type": "text",
+   "default": "Your name",
+   "about": "Who is speaking"
+  },
+  "role": {
+   "type": "text",
+   "default": "What they do",
+   "about": "Leave empty for the name alone"
+  },
+  "accent": {
+   "type": "color",
+   "default": "#61edbd",
+   "brand": "accent"
+  },
+  "paper": {
+   "type": "color",
+   "default": "#12151c",
+   "brand": "paper"
+  },
+  "font": {
+   "type": "font",
+   "default": "",
+   "brand": "font"
+  }
+ },
+ "scene": {
+  "layers": [
+   {
+    "id": "all",
+    "type": "group",
+    "opacity": {
+     "keys": [
+      [
+       {
+        "=": "D-0.45"
+       },
+       1
+      ],
+      [
+       {
+        "=": "D-0.05"
+       },
+       0,
+       "ease-in"
+      ]
+     ]
+    },
+    "children": [
+     {
+      "id": "panel",
+      "type": "group",
+      "x": {
+       "=": "X"
+      },
+      "y": {
+       "=": "H-Y"
+      },
+      "sx": {
+       "keys": [
+        [
+         0,
+         0
+        ],
+        [
+         0.5,
+         1,
+         "ease-out"
+        ]
+       ]
+      },
+      "children": [
+       {
+        "id": "card",
+        "type": "rect",
+        "x": {
+         "=": "(max(name_w,role_w)+100)/2"
+        },
+        "y": {
+         "=": "-(name_h+role_h+76+22*min(1,role_h))/2"
+        },
+        "w": {
+         "=": "(max(name_w,role_w)+100)"
+        },
+        "h": {
+         "=": "(name_h+role_h+76+22*min(1,role_h))"
+        },
+        "radius": 10,
+        "fill": "{paper}"
+       },
+       {
+        "id": "strip",
+        "type": "rect",
+        "x": 7,
+        "y": {
+         "=": "-(name_h+role_h+76+22*min(1,role_h))/2"
+        },
+        "w": 14,
+        "h": {
+         "=": "(name_h+role_h+76+22*min(1,role_h))"
+        },
+        "radius": 5,
+        "fill": "{accent}"
+       }
+      ]
+     },
+     {
+      "id": "name",
+      "type": "text",
+      "text": "{name}",
+      "size": 68,
+      "fit": [
+       {
+        "=": "W-2*X-110"
+       },
+       110
+      ],
+      "lines": 1,
+      "x": {
+       "=": "X+52"
+      },
+      "y": {
+       "keys": [
+        [
+         0.3,
+         {
+          "=": "H-Y-(name_h+role_h+76+22*min(1,role_h))+38+name_h/2+24"
+         }
+        ],
+        [
+         0.8999999999999999,
+         {
+          "=": "H-Y-(name_h+role_h+76+22*min(1,role_h))+38+name_h/2"
+         },
+         "ease-out"
+        ]
+       ]
+      },
+      "opacity": {
+       "keys": [
+        [
+         0.3,
+         0
+        ],
+        [
+         0.75,
+         1,
+         "ease-out"
+        ]
+       ]
+      },
+      "fill": "{on paper}",
+      "font": "{font}",
+      "origin": "left",
+      "align": "left",
+      "leading": 1.12
+     },
+     {
+      "id": "role",
+      "type": "text",
+      "text": "{role}",
+      "size": 38,
+      "fit": [
+       {
+        "=": "W-2*X-110"
+       },
+       70
+      ],
+      "lines": 1,
+      "x": {
+       "=": "X+52"
+      },
+      "y": {
+       "keys": [
+        [
+         0.42,
+         {
+          "=": "H-Y-38-role_h/2+24"
+         }
+        ],
+        [
+         1.02,
+         {
+          "=": "H-Y-38-role_h/2"
+         },
+         "ease-out"
+        ]
+       ]
+      },
+      "opacity": {
+       "keys": [
+        [
+         0.42,
+         0
+        ],
+        [
+         0.87,
+         1,
+         "ease-out"
+        ]
+       ]
+      },
+      "fill": "{on paper}",
+      "font": "{font}",
+      "origin": "left",
+      "align": "left",
+      "leading": 1.12,
+      "if": "role"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,380 @@
+{
+ "about": "A heading and up to three points that appear one after another",
+ "duration": 5,
+ "fields": {
+  "heading": {
+   "type": "text",
+   "default": "Three reasons"
+  },
+  "one": {
+   "type": "text",
+   "default": "First point"
+  },
+  "two": {
+   "type": "text",
+   "default": "Second point"
+  },
+  "three": {
+   "type": "text",
+   "default": "Third point"
+  },
+  "accent": {
+   "type": "color",
+   "default": "#61edbd",
+   "brand": "accent"
+  },
+  "paper": {
+   "type": "color",
+   "default": "#12151c",
+   "brand": "paper"
+  },
+  "font": {
+   "type": "font",
+   "default": "",
+   "brand": "font"
+  }
+ },
+ "scene": {
+  "background": "{paper}",
+  "layers": [
+   {
+    "id": "all",
+    "type": "group",
+    "opacity": {
+     "keys": [
+      [
+       {
+        "=": "D-0.45"
+       },
+       1
+      ],
+      [
+       {
+        "=": "D-0.05"
+       },
+       0,
+       "ease-in"
+      ]
+     ]
+    },
+    "children": [
+     {
+      "id": "heading",
+      "type": "text",
+      "text": "{heading}",
+      "size": 96,
+      "fit": [
+       {
+        "=": "W-2*X"
+       },
+       230
+      ],
+      "lines": 2,
+      "x": {
+       "=": "X"
+      },
+      "y": {
+       "keys": [
+        [
+         0.1,
+         {
+          "=": "H/2-255+36"
+         }
+        ],
+        [
+         0.7,
+         {
+          "=": "H/2-255"
+         },
+         "ease-out"
+        ]
+       ]
+      },
+      "opacity": {
+       "keys": [
+        [
+         0.1,
+         0
+        ],
+        [
+         0.55,
+         1,
+         "ease-out"
+        ]
+       ]
+      },
+      "fill": "{accent over paper}",
+      "font": "{font}",
+      "origin": "left",
+      "align": "left",
+      "leading": 1.12
+     },
+     {
+      "id": "dot_one",
+      "type": "group",
+      "if": "one",
+      "x": {
+       "=": "X+42"
+      },
+      "y": {
+       "=": "H/2+-170+60"
+      },
+      "scale": {
+       "spring": {
+        "from": 0,
+        "to": 1,
+        "start": 0.5,
+        "stiffness": 160,
+        "damping": 14
+       }
+      },
+      "children": [
+       {
+        "id": "disc_one",
+        "type": "ellipse",
+        "rx": 38,
+        "fill": "{accent}"
+       },
+       {
+        "id": "tick_one",
+        "type": "path",
+        "d": "M -15 1 L -4 13 L 17 -12",
+        "stroke": "{on accent}",
+        "width": 8,
+        "cap": "round"
+       }
+      ]
+     },
+     {
+      "id": "one",
+      "type": "text",
+      "text": "{one}",
+      "size": 60,
+      "fit": [
+       {
+        "=": "W-2*X-120"
+       },
+       130
+      ],
+      "lines": 2,
+      "x": {
+       "=": "X+112"
+      },
+      "y": {
+       "keys": [
+        [
+         0.55,
+         {
+          "=": "H/2+-170+60+36"
+         }
+        ],
+        [
+         1.15,
+         {
+          "=": "H/2+-170+60"
+         },
+         "ease-out"
+        ]
+       ]
+      },
+      "opacity": {
+       "keys": [
+        [
+         0.55,
+         0
+        ],
+        [
+         1.0,
+         1,
+         "ease-out"
+        ]
+       ]
+      },
+      "fill": "{on paper}",
+      "font": "{font}",
+      "origin": "left",
+      "align": "left",
+      "leading": 1.12,
+      "if": "one"
+     },
+     {
+      "id": "dot_two",
+      "type": "group",
+      "if": "two",
+      "x": {
+       "=": "X+42"
+      },
+      "y": {
+       "=": "H/2+0+60"
+      },
+      "scale": {
+       "spring": {
+        "from": 0,
+        "to": 1,
+        "start": 0.95,
+        "stiffness": 160,
+        "damping": 14
+       }
+      },
+      "children": [
+       {
+        "id": "disc_two",
+        "type": "ellipse",
+        "rx": 38,
+        "fill": "{accent}"
+       },
+       {
+        "id": "tick_two",
+        "type": "path",
+        "d": "M -15 1 L -4 13 L 17 -12",
+        "stroke": "{on accent}",
+        "width": 8,
+        "cap": "round"
+       }
+      ]
+     },
+     {
+      "id": "two",
+      "type": "text",
+      "text": "{two}",
+      "size": 60,
+      "fit": [
+       {
+        "=": "W-2*X-120"
+       },
+       130
+      ],
+      "lines": 2,
+      "x": {
+       "=": "X+112"
+      },
+      "y": {
+       "keys": [
+        [
+         1.0,
+         {
+          "=": "H/2+0+60+36"
+         }
+        ],
+        [
+         1.6,
+         {
+          "=": "H/2+0+60"
+         },
+         "ease-out"
+        ]
+       ]
+      },
+      "opacity": {
+       "keys": [
+        [
+         1.0,
+         0
+        ],
+        [
+         1.45,
+         1,
+         "ease-out"
+        ]
+       ]
+      },
+      "fill": "{on paper}",
+      "font": "{font}",
+      "origin": "left",
+      "align": "left",
+      "leading": 1.12,
+      "if": "two"
+     },
+     {
+      "id": "dot_three",
+      "type": "group",
+      "if": "three",
+      "x": {
+       "=": "X+42"
+      },
+      "y": {
+       "=": "H/2+170+60"
+      },
+      "scale": {
+       "spring": {
+        "from": 0,
+        "to": 1,
+        "start": 1.4,
+        "stiffness": 160,
+        "damping": 14
+       }
+      },
+      "children": [
+       {
+        "id": "disc_three",
+        "type": "ellipse",
+        "rx": 38,
+        "fill": "{accent}"
+       },
+       {
+        "id": "tick_three",
+        "type": "path",
+        "d": "M -15 1 L -4 13 L 17 -12",
+        "stroke": "{on accent}",
+        "width": 8,
+        "cap": "round"
+       }
+      ]
+     },
+     {
+      "id": "three",
+      "type": "text",
+      "text": "{three}",
+      "size": 60,
+      "fit": [
+       {
+        "=": "W-2*X-120"
+       },
+       130
+      ],
+      "lines": 2,
+      "x": {
+       "=": "X+112"
+      },
+      "y": {
+       "keys": [
+        [
+         1.45,
+         {
+          "=": "H/2+170+60+36"
+         }
+        ],
+        [
+         2.05,
+         {
+          "=": "H/2+170+60"
+         },
+         "ease-out"
+        ]
+       ]
+      },
+      "opacity": {
+       "keys": [
+        [
+         1.45,
+         0
+        ],
+        [
+         1.9,
+         1,
+         "ease-out"
+        ]
+       ]
+      },
+      "fill": "{on paper}",
+      "font": "{font}",
+      "origin": "left",
+      "align": "left",
+      "leading": 1.12,
+      "if": "three"
+     }
+    ]
+   }
+  ]
+ }
+}

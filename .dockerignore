@@ -1,0 +1,11 @@
+*
+!engine
+!dsl
+!perception
+!interfaces
+!web
+!requirements.txt
+!launcher.py
+!hypercut.py
+!hypercut_sdk.py
+**/__pycache__

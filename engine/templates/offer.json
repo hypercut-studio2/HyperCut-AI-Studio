@@ -1,0 +1,292 @@
+{
+ "about": "A product, its price and a short note, with an optional picture",
+ "duration": 4,
+ "fields": {
+  "product": {
+   "type": "text",
+   "default": "Product name"
+  },
+  "price": {
+   "type": "text",
+   "default": "$19"
+  },
+  "note": {
+   "type": "text",
+   "default": "",
+   "about": "Such as: until Sunday"
+  },
+  "picture": {
+   "type": "image",
+   "default": "",
+   "about": "Asset ID of a picture"
+  },
+  "accent": {
+   "type": "color",
+   "default": "#61edbd",
+   "brand": "accent"
+  },
+  "paper": {
+   "type": "color",
+   "default": "#12151c",
+   "brand": "paper"
+  },
+  "font": {
+   "type": "font",
+   "default": "",
+   "brand": "font"
+  }
+ },
+ "scene": {
+  "background": "{paper}",
+  "layers": [
+   {
+    "id": "all",
+    "type": "group",
+    "opacity": {
+     "keys": [
+      [
+       {
+        "=": "D-0.45"
+       },
+       1
+      ],
+      [
+       {
+        "=": "D-0.05"
+       },
+       0,
+       "ease-in"
+      ]
+     ]
+    },
+    "children": [
+     {
+      "id": "photo",
+      "type": "image",
+      "asset": "{picture}",
+      "if": "picture",
+      "x": {
+       "=": "W/2-W*.23*(1-tall)"
+      },
+      "y": {
+       "=": "H/2-H*.2*tall"
+      },
+      "w": {
+       "=": "W*(.38+.36*tall)"
+      },
+      "scale": {
+       "keys": [
+        [
+         0,
+         0.9
+        ],
+        [
+         0.7,
+         1,
+         "ease-out"
+        ]
+       ]
+      },
+      "opacity": {
+       "keys": [
+        [
+         0,
+         0
+        ],
+        [
+         0.5,
+         1,
+         "ease-out"
+        ]
+       ]
+      }
+     },
+     {
+      "id": "product",
+      "type": "text",
+      "text": "{product}",
+      "size": 84,
+      "fit": [
+       {
+        "=": "(W-2*X)*(tall+(1-tall)*(1-.56*has_picture))"
+       },
+       200
+      ],
+      "lines": 2,
+      "x": {
+       "=": "W/2+W*.24*has_picture*(1-tall)"
+      },
+      "y": {
+       "keys": [
+        [
+         0.2,
+         {
+          "=": "H/2+(H*.24*tall+20)*has_picture-40-price_h/2-product_h/2+36"
+         }
+        ],
+        [
+         0.8,
+         {
+          "=": "H/2+(H*.24*tall+20)*has_picture-40-price_h/2-product_h/2"
+         },
+         "ease-out"
+        ]
+       ]
+      },
+      "opacity": {
+       "keys": [
+        [
+         0.2,
+         0
+        ],
+        [
+         0.65,
+         1,
+         "ease-out"
+        ]
+       ]
+      },
+      "fill": "{on paper}",
+      "font": "{font}",
+      "origin": "center",
+      "align": "center",
+      "leading": 1.12
+     },
+     {
+      "id": "tag",
+      "type": "group",
+      "x": {
+       "=": "W/2+W*.24*has_picture*(1-tall)"
+      },
+      "y": {
+       "=": "H/2+(H*.24*tall+20)*has_picture+40"
+      },
+      "scale": {
+       "spring": {
+        "from": 0,
+        "to": 1,
+        "start": 0.55,
+        "stiffness": 140,
+        "damping": 13
+       }
+      },
+      "children": [
+       {
+        "id": "pill",
+        "type": "rect",
+        "w": {
+         "=": "price_w+110"
+        },
+        "h": {
+         "=": "price_h+76"
+        },
+        "radius": {
+         "=": "(price_h+76)/2"
+        },
+        "fill": "{accent}"
+       }
+      ]
+     },
+     {
+      "id": "price",
+      "type": "text",
+      "text": "{price}",
+      "size": 130,
+      "fit": [
+       {
+        "=": "(W-2*X)*(tall+(1-tall)*(1-.56*has_picture))-120"
+       },
+       170
+      ],
+      "lines": 1,
+      "x": {
+       "=": "W/2+W*.24*has_picture*(1-tall)"
+      },
+      "y": {
+       "=": "H/2+(H*.24*tall+20)*has_picture+40"
+      },
+      "opacity": {
+       "keys": [
+        [
+         0.6,
+         0
+        ],
+        [
+         1.05,
+         1,
+         "ease-out"
+        ]
+       ]
+      },
+      "fill": "{on accent}",
+      "font": "{font}",
+      "origin": "center",
+      "align": "center",
+      "leading": 1.12,
+      "scale": {
+       "spring": {
+        "from": 0.5,
+        "to": 1,
+        "start": 0.6,
+        "stiffness": 140,
+        "damping": 13
+       }
+      }
+     },
+     {
+      "id": "note",
+      "type": "text",
+      "text": "{note}",
+      "size": 40,
+      "fit": [
+       {
+        "=": "(W-2*X)*(tall+(1-tall)*(1-.56*has_picture))"
+       },
+       110
+      ],
+      "lines": 2,
+      "x": {
+       "=": "W/2+W*.24*has_picture*(1-tall)"
+      },
+      "y": {
+       "keys": [
+        [
+         0.95,
+         {
+          "=": "H/2+(H*.24*tall+20)*has_picture+120+price_h/2+note_h/2+36"
+         }
+        ],
+        [
+         1.5499999999999998,
+         {
+          "=": "H/2+(H*.24*tall+20)*has_picture+120+price_h/2+note_h/2"
+         },
+         "ease-out"
+        ]
+       ]
+      },
+      "opacity": {
+       "keys": [
+        [
+         0.95,
+         0
+        ],
+        [
+         1.4,
+         1,
+         "ease-out"
+        ]
+       ]
+      },
+      "fill": "{on paper}",
+      "font": "{font}",
+      "origin": "center",
+      "align": "center",
+      "leading": 1.12,
+      "if": "note"
+     }
+    ]
+   }
+  ]
+ }
+}
